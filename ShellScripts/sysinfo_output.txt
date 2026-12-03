@@ -1,0 +1,22 @@
+==================================================================
+SYSTEM INFORMATION REPORT
+Student: Sagar Banik | Roll No: 2601060038 | Date: 2026-12-03 22:50:48 IST
+==================================================================
+
+[CPU Information]
+  Model          : AMD Ryzen 7 7445HS w/ Radeon 740M Graphics
+  Physical Cores : 6 (Logical Threads: 12)
+
+[Memory Usage]
+  Total RAM      : 14Gi
+  Used RAM       : 7.0Gi
+  Available RAM  : 7.8Gi
+
+[Top 3 Processes by CPU Usage]
+  PID      USER         %CPU   %MEM   COMMAND
+  1107     root         7.3    0.2    omen-space-daem
+  1837     sagar        3.9    5.0    firefox
+  32029    sagar        3.5    2.4    antigravity
+
+==================================================================
+Report generated successfully.
