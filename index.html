@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sagar Banik — Developer Portfolio</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f6f2;
+      --surface-alt: #f0eee8;
+      --ink: #1a1917;
+      --muted: #5c5a54;
+      --line: #e4e1d8;
+      --accent: #2c4a3e;
+      --accent-soft: #e9efec;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Fira Sans", "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 3.25rem 1.5rem 4rem;
+    }
+
+    header {
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 2.5rem;
+    }
+
+    .kicker {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: Georgia, "Noto Serif", "Liberation Serif", serif;
+      font-size: clamp(2rem, 4vw, 2.5rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--ink);
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+      margin-top: 1rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-family: Georgia, "Noto Serif", "Liberation Serif", serif;
+      font-size: 1.28rem;
+      font-weight: 600;
+      color: var(--ink);
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 1rem;
+    }
+
+    p {
+      color: var(--ink);
+      margin-bottom: 0.9rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .skill-group {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 0.95rem 1rem;
+    }
+
+    .skill-group h3 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.55rem;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font-size: 0.83rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 1.2rem 1.3rem;
+      margin-bottom: 1rem;
+    }
+
+    .card-featured {
+      border-left: 3px solid var(--accent);
+    }
+
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.4rem 1rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .card h3 {
+      font-family: Georgia, "Noto Serif", "Liberation Serif", serif;
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .card-tag {
+      font-size: 0.78rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.12rem 0.5rem;
+      border-radius: 3px;
+      font-weight: 500;
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-bottom: 0.7rem;
+    }
+
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.88rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+
+    a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    .contact-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.75rem;
+      list-style: none;
+    }
+
+    .contact-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+      font-size: 0.92rem;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.2rem;
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="kicker">Beginner Developer Ecosystem Portfolio &middot; CSE103 Capstone</p>
+      <h1>Sagar Banik</h1>
+      <p class="subtitle">
+        BCA (Artificial Intelligence &amp; Data Science) &mdash; K.R. Mangalam University, Gurugram
+      </p>
+      <div class="meta-row">
+        <span>Batch: 2026&ndash;2029</span>
+        <span>Semester 1, Section C</span>
+        <span>Roll No: 2601060038</span>
+        <span>Gurugram, Haryana</span>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a first-year BCA (Artificial Intelligence &amp; Data Science) undergraduate at
+        K.R. Mangalam University building strong foundations in Linux systems, shell automation,
+        version control, REST APIs, and Python programming. My long-term focus is Track B
+        (Data Science &amp; AI/ML), where I combine clean engineering fundamentals with
+        explainable data workflows.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages &amp; Scripting</h3>
+          <div class="badges">
+            <span class="badge">Python (Beginner)</span>
+            <span class="badge">Bash / Shell</span>
+            <span class="badge">HTML5</span>
+            <span class="badge">CSS3</span>
+            <span class="badge">Markdown</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Developer Tools</h3>
+          <div class="badges">
+            <span class="badge">Git</span>
+            <span class="badge">GitHub</span>
+            <span class="badge">Linux CLI</span>
+            <span class="badge">curl</span>
+            <span class="badge">jq</span>
+            <span class="badge">VS Code</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Core Concepts</h3>
+          <div class="badges">
+            <span class="badge">System Profiling</span>
+            <span class="badge">Binary Arithmetic</span>
+            <span class="badge">REST APIs &amp; JSON</span>
+            <span class="badge">Conventional Commits</span>
+            <span class="badge">GitHub Pages</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article class="card card-featured">
+        <div class="card-header">
+          <h3>DeveloperPortfolio</h3>
+          <span class="card-tag">CSE103 Capstone</span>
+        </div>
+        <p>
+          End-to-end Beginner Developer Ecosystem Portfolio integrating Linux workstation
+          profiling and binary math, executable Bash scripts (<code>sysinfo.sh</code> and
+          <code>backup.sh</code>), GitHub &amp; JSONPlaceholder REST API analysis via
+          <code>curl</code>/<code>jq</code>, archived Lab 1&ndash;4 evidence, technical resume,
+          and a six-semester AI/DS learning roadmap.
+        </p>
+        <div class="card-links">
+          <a href="https://github.com/SagarBanik840/DeveloperPortfolio" target="_blank" rel="noopener">GitHub Repository &rarr;</a>
+          <a href="Portfolio/resume.pdf" target="_blank" rel="noopener">Technical Resume (PDF) &rarr;</a>
+          <a href="https://github.com/SagarBanik840/DeveloperPortfolio/blob/main/Portfolio/learning_roadmap.md" target="_blank" rel="noopener">Learning Roadmap &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h3>VANI-LEDGER</h3>
+          <span class="card-tag">AARAMBHATHON 2.0</span>
+        </div>
+        <p>
+          Explainable demand forecasting and multimodal inventory copilot for small Indian
+          sellers, separating Hinglish parsing from deterministic LightGBM + SHAP forecasting
+          pipelines.
+        </p>
+        <div class="card-links">
+          <a href="https://github.com/SagarBanik840/VANI-LEDGER" target="_blank" rel="noopener">GitHub Repository &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h3>CSE103 Lab 3 &mdash; GitHub Collaboration &amp; APIs</h3>
+          <span class="card-tag">Semester 1 Lab</span>
+        </div>
+        <p>
+          Standardised repository workflow showcasing Conventional Commits, branch merge
+          conflict resolution, Bash system diagnostics, and REST API inspection.
+        </p>
+        <div class="card-links">
+          <a href="https://github.com/SagarBanik840/cse103-lab-LAB3" target="_blank" rel="noopener">GitHub Repository &rarr;</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact &amp; Profiles</h2>
+      <ul class="contact-list">
+        <li class="contact-item">
+          <span class="contact-label">GitHub</span>
+          <a href="https://github.com/SagarBanik840" target="_blank" rel="noopener">github.com/SagarBanik840</a>
+        </li>
+        <li class="contact-item">
+          <span class="contact-label">LinkedIn</span>
+          <a href="https://www.linkedin.com/in/banik-sagar" target="_blank" rel="noopener">linkedin.com/in/banik-sagar</a>
+        </li>
+        <li class="contact-item">
+          <span class="contact-label">University Email</span>
+          <a href="mailto:2601060038@krmu.edu.in">2601060038@krmu.edu.in</a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>Sagar Banik &middot; BCA (AI &amp; DS) Batch 2026&ndash;2029</span>
+      <span>K.R. Mangalam University, Gurugram</span>
+    </footer>
+  </main>
+</body>
+</html>
