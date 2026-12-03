@@ -1,0 +1,146 @@
+==================================================================
+COMMAND 1: ls -la ~
+==================================================================
+total 72
+drwx------ 1 sagar sagar 1734 Dec  3 22:49 .
+drwxr-xr-x 1 root  root    10 Nov  1 16:34 ..
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .adal
+drwxr-xr-x 1 sagar sagar   44 Nov 21 20:33 .agents
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .aider-desk
+drwxr-xr-x 1 sagar sagar   38 Nov 17 22:25 .antigravity-ide
+drwxr-xr-x 1 sagar sagar    8 Nov 21 20:33 .astrbot
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .augment
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .autohand
+-rw------- 1 sagar sagar 7003 Dec  2 11:06 .bash_history
+-rw-r--r-- 1 sagar sagar   21 Nov  1 16:44 .bash_logout
+-rw-r--r-- 1 sagar sagar  243 Nov 19 10:21 .bash_profile
+lrwxrwxrwx 1 sagar sagar   39 Nov  5 08:05 .bashrc -> /home/sagar/.local/share/mybash/.bashrc
+-rw-r--r-- 1 sagar sagar  172 Nov  1 16:44 .bashrc.bak
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .bob
+drwx------ 1 sagar sagar 1622 Dec  3 20:07 .cache
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .claude
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .codeartsdoer
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .codebuddy
+drwxr-xr-x 1 sagar sagar   16 Nov 21 20:33 .codeium
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .codemaker
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .codestudio
+drwxr-xr-x 1 sagar sagar  986 Dec  3 22:34 .codex
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .commandcode
+drwxr-xr-x 1 sagar sagar 1988 Dec  3 06:19 .config
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .continue
+drwx------ 1 sagar sagar   36 Nov 28 16:42 .copilot
+drwxr-xr-x 1 sagar sagar   58 Dec  1 17:31 .cua-driver
+drwxr-xr-x 1 sagar sagar   20 Nov  1 16:46 Desktop
+drwxr-xr-x 1 sagar sagar  134 Dec  3 22:49 DeveloperPortfolio
+drwxr-xr-x 1 sagar sagar    0 Nov  1 16:46 Documents
+drwxr-xr-x 1 sagar sagar 1702 Dec  3 22:00 Downloads
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .forge
+drwxr-xr-x 1 sagar sagar  166 Nov 21 20:02 .gemini
+-rw-r--r-- 1 sagar sagar  268 Dec  1 17:22 .gitconfig
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .grok
+-rw-r--r-- 1 sagar sagar  345 Dec  3 20:15 .gtkrc-2.0
+drwx------ 1 sagar sagar 1464 Dec  1 18:01 .hermes
+drwxr-xr-x 1 sagar sagar   34 Nov 10 14:08 IdeaProjects
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .iflow
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .inferencesh
+drwxr-xr-x 1 sagar sagar   30 Nov 17 21:36 .ipython
+drwxr-xr-x 1 sagar sagar   30 Nov 10 13:55 .java
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .jazz
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .junie
+drwxr-xr-x 1 sagar sagar   22 Nov 17 21:34 .jupyter
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .kiro
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .kode
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .lingma
+drwxr-xr-x 1 sagar sagar   26 Nov 17 07:50 .local
+drwxr-xr-x 1 sagar sagar   20 Nov 10 14:08 .m2
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .mcpjam
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .minimax
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .moxby
+drwxr-xr-x 1 sagar sagar    0 Nov  1 16:46 Music
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .mux
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .neovate
+drwxr-xr-x 1 sagar sagar   92 Nov 18 15:26 .npm
+drwx------ 1 sagar sagar   24 Nov 26 09:21 .nv
+-rw-r--r-- 1 sagar sagar  476 Nov  1 17:55 .nvidia-settings-rc
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .ona
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .openclaw
+drwxr-xr-x 1 sagar sagar    6 Nov  2 09:47 .opencode
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .openhands
+drwxr-xr-x 1 sagar sagar   42 Nov  4 21:04 Pictures
+drwx------ 1 sagar sagar   10 Nov 17 22:25 .pki
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .pochi
+drwxr-xr-x 1 sagar sagar   18 Nov 21 20:33 .posit
+-rw-r--r-- 1 sagar sagar  179 Nov 17 07:50 .profile
+drwxr-xr-x 1 sagar sagar  312 Dec  2 20:01 Projects
+drwxr-xr-x 1 sagar sagar    0 Nov  1 16:46 Public
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .qoder
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .qoder-cn
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .qwen
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .reasonix
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .roo
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .rovodev
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .snowflake
+drwxr-xr-x 1 sagar sagar   58 Nov 30 11:46 .streamlit
+drwxr-xr-x 1 sagar sagar   10 Nov 21 20:33 .tabnine
+drwxr-xr-x 1 sagar sagar    0 Nov  1 16:46 Templates
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .terramind
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .tinycloud
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .trae
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .trae-cn
+drwxr-xr-x 1 sagar sagar    6 Nov  1 16:46 .var
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .vibe
+drwxr-xr-x 1 sagar sagar    0 Nov  1 16:46 Videos
+-rw------- 1 sagar sagar 4161 Nov 28 16:41 .viminfo
+drwxr-xr-x 1 sagar sagar   38 Nov  2 08:59 .vscode-oss
+drwxr-xr-x 1 sagar sagar   26 Nov  2 08:59 .vscode-oss-shared
+-rw-r--r-- 1 sagar sagar   40 Nov 22 17:53 .Xresources
+-rw-r--r-- 1 sagar sagar   40 Nov 22 17:53 .Xresources.backup1795350187
+-rw-r--r-- 1 sagar sagar   40 Nov 22 17:53 .Xresources.backup1795350188
+-rw-r--r-- 1 sagar sagar   40 Nov 22 17:53 .Xresources.backup1795350197
+-rw-r--r-- 1 sagar sagar   40 Nov 22 17:53 .Xresources.backup1795350203
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .zcode
+drwxr-xr-x 1 sagar sagar   12 Nov 21 20:33 .zencoder
+-rw-r--r-- 1 sagar sagar  241 Nov 19 10:21 .zshrc
+
+==================================================================
+COMMAND 2: ps aux | head -10
+==================================================================
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  21896 16200 ?        Ss   19:11   0:03 /usr/lib/systemd/systemd --switched-root --system --deserialize=59 splash
+root           2  0.0  0.0      0     0 ?        S    19:11   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    19:11   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   19:11   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   19:11   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   19:11   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   19:11   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   19:11   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I<   19:11   0:00 [kworker/R-quota_events_unbound]
+
+==================================================================
+COMMAND 3: df -h
+==================================================================
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6   98G   58G   41G  59% /
+devtmpfs        4.0M     0  4.0M   0% /dev
+tmpfs           7.5G   40M  7.4G   1% /dev/shm
+efivarfs        256K   48K  204K  19% /sys/firmware/efi/efivars
+tmpfs           3.0G  2.2M  3.0G   1% /run
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           7.5G  2.8M  7.5G   1% /tmp
+/dev/nvme0n1p6   98G   58G   41G  59% /srv
+/dev/nvme0n1p6   98G   58G   41G  59% /var/cache
+/dev/nvme0n1p6   98G   58G   41G  59% /root
+/dev/nvme0n1p6   98G   58G   41G  59% /home
+/dev/nvme0n1p6   98G   58G   41G  59% /var/log
+/dev/nvme0n1p6   98G   58G   41G  59% /var/tmp
+/dev/nvme0n1p5  2.0G  760K  2.0G   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.5G   63M  1.5G   5% /run/user/1000
+/dev/nvme0n1p3  376G  191G  186G  51% /run/media/sagar/Windows
+
+==================================================================
+COMMAND 4: free -h
+==================================================================
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       7.0Gi       1.5Gi       229Mi       6.1Gi       7.9Gi
+Swap:           14Gi       5.4Mi        14Gi
