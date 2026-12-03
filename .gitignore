@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment & Secrets
+.env
+.env.*
+
+# OS Artifacts
+.DS_Store
+Thumbs.db
+
+# Local Planning & Domain Docs (excluded from repo commits)
+GLOSSARY.md
+GLOSSARY-MAP.md
+docs/adr/
