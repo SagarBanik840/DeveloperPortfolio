@@ -114,13 +114,25 @@ DeveloperPortfolio/
 
 | File | Description |
 |------|-------------|
+| [`Screenshots/sysinfo_demo.png`](Screenshots/sysinfo_demo.png) | Live terminal execution of `./ShellScripts/sysinfo.sh` |
 | [`Screenshots/backup_demo.png`](Screenshots/backup_demo.png) | Terminal execution of `./ShellScripts/backup.sh ~/DeveloperPortfolio` showing archive filename and size |
+| [`Screenshots/api_demo.png`](Screenshots/api_demo.png) | Terminal verification of `jq` GitHub profile extraction and JSONPlaceholder post count (`100`) |
+| [`Screenshots/git_log.png`](Screenshots/git_log.png) | Terminal verification of `git log --oneline` Conventional Commit history |
 | [`Screenshots/github_profile.png`](Screenshots/github_profile.png) | GitHub profile showing bio and rendered `SagarBanik840/README.md` |
 | [`Screenshots/github_profile_2.png`](Screenshots/github_profile_2.png) | GitHub pinned repositories showing `DeveloperPortfolio` and December 2026 commit graph |
 | [`Screenshots/linkedin_profile.png`](Screenshots/linkedin_profile.png) | LinkedIn public profile (`linkedin.com/in/banik-sagar`) |
 
+### System Information Script (`sysinfo_demo.png`)
+![Terminal sysinfo demo](Screenshots/sysinfo_demo.png)
+
 ### Backup Script Verification (`backup_demo.png`)
 ![Terminal backup demo](Screenshots/backup_demo.png)
+
+### REST API & `jq` Verification (`api_demo.png`)
+![Terminal API jq demo](Screenshots/api_demo.png)
+
+### Git Commit History (`git_log.png`)
+![Git log history](Screenshots/git_log.png)
 
 ### GitHub Profile & Profile README (`github_profile.png`)
 ![GitHub profile and README](Screenshots/github_profile.png)
