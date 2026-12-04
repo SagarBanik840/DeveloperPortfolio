@@ -115,5 +115,18 @@ DeveloperPortfolio/
 | File | Description |
 |------|-------------|
 | [`Screenshots/backup_demo.png`](Screenshots/backup_demo.png) | Terminal execution of `./ShellScripts/backup.sh ~/DeveloperPortfolio` showing archive filename and size |
-| [`Screenshots/github_profile.png`](Screenshots/github_profile.png) | GitHub profile showing bio, profile README, and pinned `DeveloperPortfolio` repository |
-| [`Screenshots/linkedin_profile.png`](Screenshots/linkedin_profile.png) | LinkedIn profile showing headline with K.R. Mangalam University, skills, education, and `DeveloperPortfolio` project |
+| [`Screenshots/github_profile.png`](Screenshots/github_profile.png) | GitHub profile showing bio and rendered `SagarBanik840/README.md` |
+| [`Screenshots/github_profile_2.png`](Screenshots/github_profile_2.png) | GitHub pinned repositories showing `DeveloperPortfolio` and December 2026 commit graph |
+| [`Screenshots/linkedin_profile.png`](Screenshots/linkedin_profile.png) | LinkedIn public profile (`linkedin.com/in/banik-sagar`) |
+
+### Backup Script Verification (`backup_demo.png`)
+![Terminal backup demo](Screenshots/backup_demo.png)
+
+### GitHub Profile & Profile README (`github_profile.png`)
+![GitHub profile and README](Screenshots/github_profile.png)
+
+### GitHub Pinned Repositories (`github_profile_2.png`)
+![GitHub pinned repositories](Screenshots/github_profile_2.png)
+
+### LinkedIn Profile (`linkedin_profile.png`)
+![LinkedIn profile](Screenshots/linkedin_profile.png)
